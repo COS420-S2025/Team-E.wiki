@@ -1,3 +1,5 @@
+2/6/2026, 2pm-3:20pm, In person Ferland Balcony
+
 # Agenda
 * Introductions and role review, ensure everyone understands who they are and their expectations.
 * Discuss role swaps if needed. _**No role swaps needed**_

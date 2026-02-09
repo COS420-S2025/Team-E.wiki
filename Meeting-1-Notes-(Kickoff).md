@@ -30,6 +30,15 @@ _**Notes in bold italics**_
 * Some prior solutions assume that the user already has knowledge of computer parts, and so can be hard to use for beginners.
 * How can we make it easy to understand how powerful/capable a given computer is?
 
+# Problem Statement 1, draft 2:
+* Consumers have a need that can be accomplished by a computer. 
+* They look at computers and choose the one that looks the best, but many of these people return them for not fitting their needs.
+* This resulted from a lack of knowledge on what each part of the computer was used for and a restriction of information from the tech store.
+* Prior solutions to this are college classes or YouTube channels that go through these previous topics. 
+* The issue with this is not everybody can afford the classes or can trust the YouTube influencers.
+* How can we design a web application to help make the knowledge of the computer parts more accessible to people?
+
+
 # Problem Statement 2:
 * A substantial number of people struggle with basic computer functions.
 * They might not be informed or unaware of the various tools and functions computer websites and programs may have.

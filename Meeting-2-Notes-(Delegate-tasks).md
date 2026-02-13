@@ -14,7 +14,7 @@ Participants: Caramon C., Steven H., Grace C., Eliot C.
 * Go over general guidelines of project deliverables and submission requirements.
 
 _**Prior solution paragraphs, problem statement revision, and application description tasks must be done by Sunday night, 11:59pm.**_
-_**Every other task (apart from reviews) must be done by Tuesday night, 11:59pm**_
+_**Every other task (apart from reviews) must be done by Tuesday night, 11:59pm.**_
 _**Reviews, and the entire deliverable due Thursday night, 11:59pm**_
 
 _**Notes in bold italics**_

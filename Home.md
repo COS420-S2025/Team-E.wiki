@@ -1,11 +1,15 @@
 Welcome to the Team-E wiki!
 
-## Pages:
+# Pages:
  
 ### - [Discord Policies](https://github.com/COS420-S2025/Team-E/wiki/Discord-Policies)
  
 ### - [Meeting Times & Agenda](https://github.com/COS420-S2025/Team-E/wiki/Team-E-Meeting-Times-&-Agenda)
 
+# Deliverable 0:
+
 ### - [Meeting 1 Notes (Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-1-Notes-(Kickoff))
 
 ### - [Meeting 2 Notes (Delegate Tasks)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-2-Notes-(Delegate-tasks))
+
+### - [Meeting 3 Notes (Task Management)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-3-Notes-(Deliverable-0-Task-Management))

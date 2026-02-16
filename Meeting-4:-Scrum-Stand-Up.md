@@ -1,9 +1,21 @@
-2/16/2026, 2pm-3:00pm, online
+2/16/2026, 2pm-3:00pm, Online
 
 People present: Caramon C. , Steven H. , Grace C. , Eliot C.
 
 ## Agenda
 
+* Check in with GitHub tasks. How are they coming? Any questions? _**Update for the future, when working on a Github task and you feel like you have finished your assignment, feel free to leave a comment and close the task, showing your assigned reviewer that it is ready for reviewer.**_
+* Reminder: all tasks, aside from reviews, must be completed by Tuesday midnight 11:59 pm so that we have ample time for reviews and revisions.
+  * This includes the user stories as well.
+  * _**Please TRY to get reviews done Wednesday, just so that there’s enough time leftover for submission on Thursday.**_
+* Please start transitioning towards reviewing the deliverable document. Provide comments, feedback, and suggestions on both the document and GitHub tasks.
+  * Feel free to review the entire document if you’d like as well.
+* Look over Eliot´s prototype for task diagrams. Are they suitable and capture our vision? _**Looks good, keep going with the other three.**_
+* Proper word tense to be using for the deliverable. Should we address the reader, or refer to “user” at all times? _**We decided on “user” for the time being.**_
+* Use the remaining time to finish revising problem statements. _**Comfortable with revisions, get this submitted as soon as possible.**_
+* Questions? Our next meeting won’t be for another 4 days aside from class times. 
+
+_**Notes added in bold italics**_
 
 ## Revised Problem Statements:
 

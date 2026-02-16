@@ -14,4 +14,4 @@ Welcome to the Team-E wiki!
 
 ### - [Meeting 3 Notes (Task Management)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-3-Notes-(Deliverable-0-Task-Management))
 
-### - [Meeting 4 Notes (Scrum Stand Up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-4:-Scrum-Stand-Up)
+### - [Meeting 4 Notes (Scrum Stand Up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-4-Notes-(Scrum-Stand-Up))

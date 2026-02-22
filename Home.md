@@ -19,3 +19,5 @@ Welcome to the Team-E wiki!
 # Deliverable 1:
 
 ### - [Meeting 5 Notes (Task Management)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-5-Notes-(Task-Management))
+
+### - [Meeting 6 Notes (Check In)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-6-Notes-(Check-In))

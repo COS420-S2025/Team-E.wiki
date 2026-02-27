@@ -24,4 +24,4 @@ Welcome to the Team-E wiki!
 
 # Deliverable 2:
 
-### - Meeting 7 Notes (Sprint 2 Kickoff)
+### - [Meeting 7 Notes (Sprint 2 Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-7-Notes-(Sprint-2-Kickoff))

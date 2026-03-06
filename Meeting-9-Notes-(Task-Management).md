@@ -11,6 +11,6 @@ Participants: Grace C., Steven H., Caramon C., Eliot C.
   * _**Grace will be the wizard.**_
 * Sprint Backlog, be sure to link User Stories if we contribute to them. _**We’ll focus on this for next deliverable as we haven’t begun functional requirements yet**_
 * Disclaimer about AI use, Troy will be providing a form that needs to be filled out.
-* _**I will not be available Saturday or Sunday 3/7, 3/8. I’ll prepare a meeting agenda for Sunday, but it's up to you to discuss/fill it out further.**_
+* _**I (Caramon) will not be available Saturday or Sunday 3/7, 3/8. I’ll prepare a meeting agenda for Sunday, but it's up to you to discuss/fill it out further.**_
 
 _**Notes in bold italics**_

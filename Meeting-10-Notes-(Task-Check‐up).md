@@ -13,3 +13,5 @@ Participants: Grace C., Steven H., Eliot C.
   * I (Caramon) am assigned to revise previous deliverables. If feedback is released while I am gone, it will be my top priority once I get back.
 
 _**When submitting this deliverable to GitHub, we will back up our deliverable 2 files there**_
+
+_**Notes in Bold Italics**_

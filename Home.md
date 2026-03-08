@@ -30,4 +30,4 @@ Welcome to the Team-E wiki!
 
 ### - [Meeting 9 Notes (Task Management)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-9-Notes-(Task-Management))
 
-### - Meeting 10 Notes (Task Check-up)
+### - [Meeting 10 Notes (Task Check-up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-10-Notes-(Task-Check%E2%80%90up))

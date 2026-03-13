@@ -10,6 +10,6 @@ Participants: Grace C., Steven H., Eliot C., Caramon C.
 * Reminder to fill out peer review sheets. You should just use the same one as last time. These are due at 5pm tomorrow!
 * What can we get prepared for deliverable 3? _**Nothing we know of; we will wait for the rubric.**_
 * Have a good break!
-* **_Note: Next Web Textbook_** 
+* **_Note: Next Web Textbook due in 10 days_** 
 
 _**Notes in bold italics**_

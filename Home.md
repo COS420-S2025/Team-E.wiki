@@ -35,3 +35,7 @@ Welcome to the Team-E wiki!
 ### - [Meeting 11 Notes (Task Check-up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-11-Notes-(Task-Check%E2%80%90Up))
 
 ### - [Meeting 12 Notes (Sprint Review)](https://github.com/COS420-S2025/Team-E/wiki/Meetin-12-Notes-(Sprint-Review))
+
+# Deliverable 3:
+
+### - [Meeting 13 Notes (Sprint Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-13-Notes-(Sprint-Kickoff))

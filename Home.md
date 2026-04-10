@@ -57,3 +57,5 @@ Welcome to the Team-E wiki!
 ### - [Meeting 20 Notes (Task Wrap Up / Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-20-Notes-(Task-Wrap-Up---Kickoff))
 
 ### - [Meeting 21 Notes (Scrum Stand Up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-21-Notes-(Deliverable-4-Scrum-Stand-Up))
+
+### - [Meeting 22 Notes (Semester Check In)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-22-Notes-(Semester-Check-In))

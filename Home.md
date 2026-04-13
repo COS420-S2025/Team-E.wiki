@@ -62,4 +62,4 @@ Welcome to the Team-E wiki!
 
 ### - [Meeting 23 Notes (Task Check In)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-23-Notes-(Task-Check-In))
 
-### - [Meeting 24 Notes (Scrum Stand Up)](url)
+### - [Meeting 24 Notes (Scrum Stand Up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-24-Notes-(Scrum-Stand-Up))

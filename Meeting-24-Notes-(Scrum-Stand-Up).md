@@ -20,5 +20,3 @@ Attendees: [Eliot Cole](mailto:eliot.cole@maine.edu) [Grace Cochran](mailto:grac
 * Await further instruction on DCD Document
 * Continue to work on what we need to.
 * Put this meeting in the GitHub Wiki.
-
-_**Notes in bold italics**_

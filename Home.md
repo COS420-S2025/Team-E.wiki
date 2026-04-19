@@ -65,3 +65,7 @@ Welcome to the Team-E wiki!
 ### - [Meeting 24 Notes (Scrum Stand Up)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-24-Notes-(Scrum-Stand-Up))
 
 ### - [Meeting 25 Notes (Deliverable 4 Sprint Review)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-25-Notes-(Deliverable-4-Sprint-Review))
+
+# Deliverable 5:
+
+### - [Meeting 26 Notes (Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-26-(Kickoff))

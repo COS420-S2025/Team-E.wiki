@@ -70,6 +70,6 @@ Welcome to the Team-E wiki!
 
 ### - [Meeting 26 Notes (Kickoff)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-26-(Kickoff))
 
-### - [Meeting 27 Notes (Scrum Standup)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-27-Notes-(Scrum-Standup))'
+### - [Meeting 27 Notes (Scrum Standup)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-27-Notes-(Scrum-Standup))
 
 ### - [Meeting 28 Notes (Final Submission)](https://github.com/COS420-S2025/Team-E/wiki/Meeting-28-Notes-(Final-Submission)rl)
